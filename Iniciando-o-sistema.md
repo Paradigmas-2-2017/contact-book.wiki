@@ -1,6 +1,6 @@
 # Iniciando o sistema
 
-Para rodar o sistema localmente, levando em consideração a utilização de sistemas operacionais baseados em UNIX, com Git e com as demais dependências instaladas, deve-se realizar o seguinte procedimento:
+<p align="justify">Para rodar o sistema localmente, levando em consideração a utilização de sistemas operacionais baseados em UNIX, com Git e com as demais dependências instaladas, deve-se realizar o seguinte procedimento:
 
 1. Clonar o repositório:
 
@@ -56,4 +56,4 @@ Para rodar o sistema localmente, levando em consideração a utilização de sis
 
 7. Iniciar o sistema executando a função principal:
 
-`*Main> main`
+`*Main> main`</p>
