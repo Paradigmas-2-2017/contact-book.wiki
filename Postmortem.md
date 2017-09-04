@@ -12,7 +12,7 @@
 - A não participação de membros do grupo tornou-se um risco para a entrega do escopo determinado previamente.
 - O uso de uma árvore binária simples que não garante a integridade da estrutura de dados pode gerar degeneração da árvore e queda no desempenho da busca. 
 
-# 4. Pontos a Melhorar (vê se isso aqui embaixo fica bom)
+# 4. Pontos a Melhorar 
 - Exceção não tratada ao fazer busca por contato não cadastrado.
 - Exceção não tratada ao tentar excluir um usuário não cadastrado;
 - Exceção não tratada ao tentar iniciar o sistema apos excluir o último contato cadastrado, uma vez que o interpretador não consegue lidar com o arquivo “contacts.txt” em branco. Possível solução: manter um arquivo que grava o número de contatos cadastrados, para que ao se verificar que o último contato foi excluído, o arquivo “contacts.txt” possa também ser excluído, e assim, posteriormente recriado ao cadastrar um novo contato.
