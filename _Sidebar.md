@@ -6,5 +6,5 @@
 **Projeto** :desktop_computer: 
 
 * **[[Dependências]]**
-* **[[Executando o sistema]]**
+* **[[Iniciando o sistema]]**
 * **[[Postmortem]]**
